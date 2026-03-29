@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', function() {
   let images = [];
 
   // Картинка (можно заменить на свою)
-  const IMG_URL = '../img/footprint.png';
+  const IMG_URL = 'img/footprint.png';
 
   // Случайный угол от 0 до 360
   function randomAngle() {
@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', function() {
     let startMouseX, startMouseY;
     let startLeft, startTop;
 
-    element.addEventListener('mousedown', (e) => {
+    element.addEventListener('pointerdown', (e) => {
       e.preventDefault();
       isDragging = true;
 
@@ -183,7 +183,7 @@ document.addEventListener('DOMContentLoaded', function() {
       element.classList.add('dragging');
     });
 
-    window.addEventListener('mousemove', (e) => {
+    window.addEventListener('pointermove', (e) => {
       if (!isDragging) return;
 
       e.preventDefault();
@@ -205,7 +205,7 @@ document.addEventListener('DOMContentLoaded', function() {
       element.style.top = newTop + 'px';
     });
 
-    window.addEventListener('mouseup', () => {
+    window.addEventListener('pointerup', () => {
       if (isDragging) {
         isDragging = false;
         element.classList.remove('dragging');
@@ -251,7 +251,7 @@ document.addEventListener('DOMContentLoaded', function() {
     CARROT_SIZE = getCarrotSize(window.innerWidth);
   });
 
-  const CARROT_IMG = '../img/carrot.png';
+  const CARROT_IMG = 'img/carrot.png';
 
   // Случайный угол от -30 до 30 градусов
   function randomAngle() {
@@ -499,7 +499,7 @@ document.addEventListener('DOMContentLoaded', function() {
     let startMouseX, startMouseY;
     let startLeft, startBottom;
 
-    element.addEventListener('mousedown', (e) => {
+    element.addEventListener('pointerdown', (e) => {
       e.preventDefault();
       isDragging = true;
 
@@ -511,7 +511,7 @@ document.addEventListener('DOMContentLoaded', function() {
       element.classList.add('dragging');
     });
 
-    window.addEventListener('mousemove', (e) => {
+    window.addEventListener('pointermove', (e) => {
       if (!isDragging) return;
 
       e.preventDefault();
@@ -533,7 +533,7 @@ document.addEventListener('DOMContentLoaded', function() {
       element.style.bottom = newBottom + 'px';
     });
 
-    window.addEventListener('mouseup', () => {
+    window.addEventListener('pointerup', () => {
       if (isDragging) {
         isDragging = false;
         element.classList.remove('dragging');
